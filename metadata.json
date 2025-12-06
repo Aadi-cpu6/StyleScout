@@ -1,0 +1,7 @@
+{
+  "name": "StyleScout AI",
+  "description": "AI-powered facial analysis and hairstyle recommendation engine.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
